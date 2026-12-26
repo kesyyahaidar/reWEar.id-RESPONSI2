@@ -1,0 +1,29 @@
+:root { --krem:#E8D1A7; --karamel:#84592B; --wine:#743014; --zaitun:#9D9167; --cokelat:#442D1C; }
+body { background: var(--krem); color: var(--cokelat); font-family: 'Space Grotesk', sans-serif; display: flex; flex-direction: column; min-height: 100vh; }
+h1, h2, .navbar-brand { font-family: 'Bagel Fat One', system-ui, sans-serif; font-weight: 400; }
+.navbar { background: var(--cokelat); }
+.navbar .navbar-brand, .navbar .nav-link, .navbar .nav-link.active { color: var(--krem); }
+.navbar .nav-link.active { text-decoration: underline; text-underline-offset: 6px; }
+.navbar-brand { font-size: 1.8rem; }
+.navbar-toggler { background: var(--krem); }
+.btn-utama, .btn-utama:hover, .btn-utama:disabled { background: var(--wine); border-color: var(--wine); color: var(--krem); }
+.btn-utama:hover { filter: brightness(1.15); }
+.hero { background: linear-gradient(90deg, rgba(68,45,28,.88), rgba(68,45,28,.35)), url('../img/hero.jpg') center / cover; color: var(--krem); padding: 8rem 0; }
+.hero h1 { font-size: clamp(3rem, 8vw, 5.5rem); max-width: 10em; }
+.teks { max-width: 60ch; font-size: 1.1rem; }
+.kartu { background: #f4e6c9; border: 1px solid var(--zaitun); height: 100%; }
+.kartu img { aspect-ratio: 4/5; object-fit: cover; width: 100%; }
+.harga { color: var(--wine); font-weight: 600; }
+.filter { border: 1px solid var(--karamel); color: var(--cokelat); }
+.filter.aktif { background: var(--karamel); color: #fff; }
+footer { background: var(--cokelat); color: var(--krem); margin-top: auto; }
+.panel { background:#fffdf7; border:2px solid var(--cokelat); border-radius:16px; padding:1.5rem; }
+.kotak { display:inline-block; width:14px; height:14px; border-radius:3px; }
+.grafik { display:flex; gap:.75rem; align-items:flex-end; height:300px; }
+.kolom { flex:1; text-align:center; min-width:0; }
+.batang { display:flex; flex-direction:column; justify-content:flex-end; font-size:.8rem; }
+.batang i { display:block; border-top:2px solid #fffdf7; }
+.ringkas { border:1px solid var(--zaitun); border-radius:10px; padding:.75rem; }
+.ringkas strong { display:block; font-size:1.3rem; }
+body { font-family: 'Space Grotesk', sans-serif; }
+h1, h2, .navbar-brand { font-family: 'Dancing Script', cursive; font-weight: 400; }
