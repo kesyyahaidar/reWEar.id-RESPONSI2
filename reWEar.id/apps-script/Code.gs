@@ -61,7 +61,7 @@ function akun_(d) {
     return d.aksi === 'masuk' && d.pass === 'masuk123' ? sesi_('cust', 'Customer') : { ok: false };
   }
   if (d.user === 'admin@gmail.com') {
-    const p = PropertiesService.getScriptProperties().getProperty('ADMIN_PASS');
+    const p = 'masuk123'; // hanya untuk demo tugas
     return d.aksi === 'masuk' && p && d.pass === p ? sesi_('admin', 'Admin') : { ok: false };
   }
   const ss = SpreadsheetApp.getActiveSpreadsheet();
